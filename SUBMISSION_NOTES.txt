@@ -1,0 +1,6 @@
+SUBMISSION CHECKLIST
+1. Review and understand the source code before submission.
+2. Run `python main.py` and capture your own screenshots if your instructor requires live evidence.
+3. Add your name/course details if your institution requires them.
+4. Runtime timings vary by computer; regenerate them on your own machine if required.
+5. If the portal accepts only one PDF, upload docs/Capstone_Report.pdf. If source code is requested, upload this ZIP.

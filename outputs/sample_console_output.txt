@@ -1,0 +1,36 @@
+\n=== INTELLIGENT COURIER PLANNING SYSTEM ===
+Vehicle capacity: 18 kg
+\n1) PARCELS SORTED BY PRIORITY / DEADLINE
+  P001 | priority 5 | deadline 45 min | 5 kg | value 95 | North Hub
+  P004 | priority 5 | deadline 60 min | 3 kg | value 90 | West End
+  P009 | priority 5 | deadline 75 min | 4 kg | value 88 | University
+  P002 | priority 4 | deadline 90 min | 4 kg | value 75 | East Market
+  P011 | priority 4 | deadline 105 min | 6 kg | value 72 | Airport
+  P006 | priority 4 | deadline 120 min | 5 kg | value 80 | Airport
+  P008 | priority 3 | deadline 150 min | 2 kg | value 60 | North Hub
+  P012 | priority 3 | deadline 165 min | 4 kg | value 58 | University
+  P003 | priority 3 | deadline 180 min | 7 kg | value 55 | South Park
+  P010 | priority 2 | deadline 210 min | 3 kg | value 40 | West End
+  P005 | priority 2 | deadline 240 min | 6 kg | value 35 | East Market
+  P007 | priority 1 | deadline 300 min | 8 kg | value 25 | South Park
+\n2) OPTIMAL 0/1 KNAPSACK PACKING PLAN
+  P001 -> North Hub (5 kg, value 95)
+  P004 -> West End (3 kg, value 90)
+  P009 -> University (4 kg, value 88)
+  P002 -> East Market (4 kg, value 75)
+  P008 -> North Hub (2 kg, value 60)
+Total weight: 18 / 18 kg
+Total selected value: 408
+\n3) DELIVERY ROUTE (Nearest Neighbor + Dijkstra shortest-path legs)
+Depot -> North Hub -> East Market -> University -> West End -> Depot
+Total route distance: 20.00 km
+  Depot to North Hub: 4.00 km via Depot -> North Hub
+  North Hub to East Market: 3.00 km via North Hub -> East Market
+  East Market to University: 4.00 km via East Market -> University
+  University to West End: 4.00 km via University -> West End
+  West End to Depot: 5.00 km via West End -> Depot
+\n4) COMPONENT RUNTIMES (single demo run)
+  Merge Sort: 0.0313 ms
+  Knapsack DP: 0.0452 ms
+  Route planning: 0.0751 ms
+\nSaved detailed result to outputs/demo_result.json

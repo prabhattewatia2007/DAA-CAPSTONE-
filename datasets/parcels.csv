@@ -1,0 +1,13 @@
+parcel_id,priority,deadline_minutes,weight,value,destination
+P001,5,45,5,95,North Hub
+P002,4,90,4,75,East Market
+P003,3,180,7,55,South Park
+P004,5,60,3,90,West End
+P005,2,240,6,35,East Market
+P006,4,120,5,80,Airport
+P007,1,300,8,25,South Park
+P008,3,150,2,60,North Hub
+P009,5,75,4,88,University
+P010,2,210,3,40,West End
+P011,4,105,6,72,Airport
+P012,3,165,4,58,University

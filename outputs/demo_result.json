@@ -1,0 +1,108 @@
+{
+  "vehicle_capacity_kg": 18,
+  "selected_parcels": [
+    {
+      "parcel_id": "P001",
+      "priority": "5",
+      "deadline_minutes": "45",
+      "weight": "5",
+      "value": "95",
+      "destination": "North Hub"
+    },
+    {
+      "parcel_id": "P004",
+      "priority": "5",
+      "deadline_minutes": "60",
+      "weight": "3",
+      "value": "90",
+      "destination": "West End"
+    },
+    {
+      "parcel_id": "P009",
+      "priority": "5",
+      "deadline_minutes": "75",
+      "weight": "4",
+      "value": "88",
+      "destination": "University"
+    },
+    {
+      "parcel_id": "P002",
+      "priority": "4",
+      "deadline_minutes": "90",
+      "weight": "4",
+      "value": "75",
+      "destination": "East Market"
+    },
+    {
+      "parcel_id": "P008",
+      "priority": "3",
+      "deadline_minutes": "150",
+      "weight": "2",
+      "value": "60",
+      "destination": "North Hub"
+    }
+  ],
+  "total_value": 408,
+  "total_weight_kg": 18,
+  "route": [
+    "Depot",
+    "North Hub",
+    "East Market",
+    "University",
+    "West End",
+    "Depot"
+  ],
+  "route_distance_km": 20.0,
+  "legs": [
+    {
+      "from": "Depot",
+      "to": "North Hub",
+      "distance": 4.0,
+      "path": [
+        "Depot",
+        "North Hub"
+      ]
+    },
+    {
+      "from": "North Hub",
+      "to": "East Market",
+      "distance": 3.0,
+      "path": [
+        "North Hub",
+        "East Market"
+      ]
+    },
+    {
+      "from": "East Market",
+      "to": "University",
+      "distance": 4.0,
+      "path": [
+        "East Market",
+        "University"
+      ]
+    },
+    {
+      "from": "University",
+      "to": "West End",
+      "distance": 4.0,
+      "path": [
+        "University",
+        "West End"
+      ]
+    },
+    {
+      "from": "West End",
+      "to": "Depot",
+      "distance": 5.0,
+      "path": [
+        "West End",
+        "Depot"
+      ]
+    }
+  ],
+  "runtime_ms": {
+    "merge_sort": 0.03132699999852662,
+    "knapsack_dp": 0.04517699999695424,
+    "route_planning": 0.07511199999754581
+  }
+}

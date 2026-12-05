@@ -1,0 +1,16 @@
+from,to,distance_km
+Depot,North Hub,4.0
+Depot,East Market,6.0
+Depot,West End,5.0
+North Hub,East Market,3.0
+North Hub,University,5.0
+North Hub,West End,6.0
+East Market,South Park,4.0
+East Market,Airport,8.0
+West End,South Park,3.0
+West End,University,4.0
+South Park,Airport,5.0
+South Park,University,6.0
+University,Airport,3.0
+East Market,University,4.0
+North Hub,Airport,9.0
